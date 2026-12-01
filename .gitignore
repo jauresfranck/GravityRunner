@@ -1,0 +1,75 @@
+# Visual Studio
+.vs/
+
+# Fichiers objets compilés
+*.slo
+*.lo
+*.o
+*.obj
+
+# En-têtes précompilés
+*.gch
+*.pch
+
+# Bibliothèques dynamiques compilées
+*.so
+*.dylib
+*.dll
+
+# Fichiers de module Fortran
+*.mod
+
+# Bibliothèques statiques compilées
+*.lai
+*.la
+*.a
+*.lib
+
+# Exécutables
+*.exe
+*.out
+*.app
+*.ipa
+
+# Fichiers de projet générés par le moteur
+*.xcodeproj
+*.xcworkspace
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+.vsconfig
+
+# Ressources précompilées
+SourceArt/**/*.png
+SourceArt/**/*.tga
+
+# Binaires
+Binaries/*
+Plugins/**/Binaries/*
+
+# Builds
+Build/*
+
+# Liste blanche des fichiers PakBlacklist-<BuildConfiguration>.txt
+!Build/*/
+Build/*/**
+!Build/*/PakBlacklist*.txt
+
+# Ne pas ignorer les icônes dans Build
+!Build/**/*.ico
+
+# Données générées pour les cartes
+*_BuiltData.uasset
+
+# Fichiers de configuration générés par l'éditeur
+Saved/*
+
+# Fichiers sources compilés
+Intermediate/*
+Plugins/**/Intermediate/*
+
+# Cache de l'éditeur
+DerivedDataCache/*
